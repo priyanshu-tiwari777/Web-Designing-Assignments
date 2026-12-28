@@ -1,0 +1,55 @@
+<html>
+ <head>
+ <title>html experiment</title>
+ </head>
+ <body>
+ <h1 align="center">Global Daily News</h1>
+ <p align="center"> Your Tursted Source For Latest Update </p>
+ <hr>
+ <table align="center">
+ 
+ <tr>
+ <td>
+ <a href="#World">World</a>|
+ <a href="#Sports">Sports</a>|
+ <a href="#Entertainment">Entertainment</a>|
+ <a href="#Podcast">Podcast</a>|
+ <a href="#Contact">Contact</a>|
+ </td>
+ </tr>
+ </table>
+ <hr>
+ <h2> World News</h2>
+ <p>Today's top stories from around the world. get the latest news on 
+international events, politics, and more.</p>
+ <img 
+src="https://ichef.bbci.co.uk/news/1024/cpsprodpb/F5F6/production/_96566926_bbc_wn_r
+gb.png.webp" alt="World News" height="500">
+ <a herf="https://www.bbc.com/audio/play/live/bbc_world_service"></a>
+ <br>
+ <h2>Sports Update</h2>
+ <p>Highlights of Yesterday's Football match thrilling last-minute 
+goals</p>
+<iframe width="560" height="315" 
+src="https://www.youtube.com/embed/vRjaGgDsWSo?si=h84oPFFHMPEoMDEF" title="YouTube 
+video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
+encrypted-media; gyroscope; picture-in-picture; web-share" 
+referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<br>
+<h2>Entertainment Buzz</h2>
+<p>New MOvie trailer released today. fans are excited</p>
+<iframe width="560" height="315" 
+src="https://www.youtube.com/embed/T0Uduwg2W2w?si=C7tqZovwNduHkhAe" title="YouTube 
+video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
+encrypted-media; gyroscope; picture-in-picture; web-share" 
+referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<br>
+<h2>News Podcast</h2>
+<p>Listen to today's top Headline</p>
+<audio controls>
+ <source src="c:\Users\123\Downloads\song.mp3 " type="audio/mp3"> </audio>
+<h2>Contact Us</h2>
+<p><b>Email</b>:info@globalnews.com</p>
+<p>&copy,2025 Global Daily News</p>
+ </body>
+</html>
