@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form method="post" action="submit.html">
+
+        <label>Full Name:</label><br>
+        <input type="text" name="name" placeholder="Enter Name" required>
+        <br><br>
+
+        <label>Roll Number:</label><br>
+        <input type="text" name="rollno" placeholder="Enter Roll Number" required>
+        <br><br>
+
+        <label>Email ID:</label><br>
+        <input type="email" name="email" placeholder="abc@example.com" required>
+        <br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone" placeholder="Enter Phone Number" required>
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Course:</label><br>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="B.Tech">B.Tech</option>
+            <option value="BCA">BCA</option>
+            <option value="B.Sc">B.Sc</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="3" cols="25" placeholder="Enter Address"></textarea>
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
