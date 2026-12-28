@@ -1,0 +1,98 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Experiment 8 - Student Profile Cards</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        /* Flex Container */
+        .container {
+            display: flex;
+            flex-direction: row;         /* Arranges cards left to right */
+            justify-content: space-around; /* Distributes space evenly */
+            align-items: center;         /* Aligns items on cross axis */
+            flex-wrap: wrap;             /* Moves cards to next line if needed */
+            padding: 20px;
+        }
+
+        /* Student Profile Card */
+        .card {
+            background-color: white;
+            border: 2px solid black;
+            border-radius: 10px;
+            width: 250px;
+            padding: 20px;
+            margin: 10px;
+
+            /* Inner Flexbox for card items */
+            display: flex;
+            flex-direction: column;      /* Stacks items top to bottom */
+            align-items: center;         /* Centers items horizontally */
+        }
+
+        .circle {
+            width: 70px;
+            height: 70px;
+            background-color: blue;
+            color: white;
+            border-radius: 50%;
+            font-size: 24px;
+            font-weight: bold;
+
+            /* Centers text inside the circle */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Profile Cards</h2>
+
+    <!-- Main Flex Container -->
+    <div class="container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <div class="circle">AS</div>
+            <h3>Aarav Sharma</h3>
+            <p>Course: B.Tech CSE</p>
+            <p>Roll No: 101</p>
+            <button>View Profile</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <div class="circle">PV</div>
+            <h3>Priya Verma</h3>
+            <p>Course: B.Tech IT</p>
+            <p>Roll No: 102</p>
+            <button>View Profile</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <div class="circle">RG</div>
+            <h3>Rohan Gupta</h3>
+            <p>Course: B.Tech ECE</p>
+            <p>Roll No: 103</p>
+            <button>View Profile</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
