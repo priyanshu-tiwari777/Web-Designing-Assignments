@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Experiment 6 - Product Page</title>
+    <style>
+        /* Page font and background color */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header styling */
+        h1 {
+            background-color: #333333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin: 0;
+        }
+
+        /* Main product box */
+        .product-box {
+            width: 500px;
+            background-color: white;
+            border: 2px solid #cccccc;
+            margin: 30px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Product image size and border */
+        img {
+            width: 250px;
+            height: 250px;
+            border: 1px solid #999999;
+        }
+
+        /* Product title */
+        h2 {
+            color: #222222;
+            font-size: 24px;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        /* Product price */
+        .price {
+            color: green;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        /* Product description */
+        .desc {
+            color: #555555;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        /* Buy button */
+        button {
+            width: 150px;
+            height: 40px;
+            background-color: blue;
+            color: white;
+            font-size: 16px;
+            border: none;
+            padding: 10px;
+            margin: 5px;
+        }
+
+        /* Video box */
+        .video-box {
+            width: 500px;
+            background-color: white;
+            border: 2px solid #cccccc;
+            margin: 20px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        iframe {
+            width: 400px;
+            height: 225px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My Online Store</h1>
+
+    <!-- Product Container -->
+    <div class="product-box">
+        <img src="https://placeholder.com" alt="Smart Watch">
+        <h2>Digital Smart Watch</h2>
+        <p class="price">Price: Rs. 1,999</p>
+        <p class="desc">Waterproof smart watch with heart rate monitor and 7-day battery backup.</p>
+        <button>Add to Cart</button>
+        <button>Buy Now</button>
+    </div>
+
+    <!-- YouTube Video Container -->
+    <div class="video-box">
+        <h3>Product Video</h3>
+        <iframe src="https://youtube.com"></iframe>
+    </div>
+
+</body>
+</html>
