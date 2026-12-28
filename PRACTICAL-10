@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Basic E-Commerce Navbar</title>
+  <style>
+    /* Basic Page Setup */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Mobile-First Navbar (Default: Small Screens) */
+    .navbar {
+      display: flex;
+      flex-direction: column;   /* Stack items vertically */
+      align-items: center;      /* Center items horizontally */
+      background-color: #222;
+      padding: 15px;
+    }
+
+    .logo {
+      color: orange;
+      font-size: 1.5rem;        /* Relative unit: rem */
+      font-weight: bold;
+      text-decoration: none;
+      display: block;           /* Display: block */
+      margin-bottom: 10px;
+    }
+
+    .nav-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: center;
+    }
+
+    .nav-links li {
+      display: block;           /* Stacked on mobile */
+      margin: 8px 0;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      display: inline-block;    /* Display: inline-block */
+      padding: 8px 12px;
+    }
+
+    .nav-links a:hover {
+      background-color: orange;
+      color: black;
+    }
+
+    /* Sub-bar using Float and Clear */
+    .top-bar {
+      background-color: #444;
+      color: white;
+      padding: 8px 20px;
+      font-size: 0.9rem;
+    }
+
+    .left-text {
+      float: left;
+    }
+
+    .right-text {
+      float: right;
+    }
+
+    .clear {
+      clear: both;              /* Clears floated elements */
+    }
+
+    /* Media Query for Larger Screens (Tablets & Desktops) */
+    @media (min-width: 768px) {
+      .navbar {
+        flex-direction: row;          /* Align items in a row */
+        justify-content: space-between; /* Space between logo and links */
+      }
+
+      .logo {
+        margin-bottom: 0;
+      }
+
+      .nav-links li {
+        display: inline;              /* Display: inline on desktop */
+        margin: 0 5px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <a href="#" class="logo">MyShop</a>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Cart</a></li>
+      <li><a href="#">Login</a></li>
+    </ul>
+  </div>
+
+  <!-- Float & Clear Example Bar -->
+  <div class="top-bar">
+    <span class="left-text">Free Shipping</span>
+    <span class="right-text">Help: 1800-123-456</span>
+    <div class="clear"></div>
+  </div>
+
+  <!-- Main Content -->
+  <div style="padding: 20px;">
+    <h2>Welcome to MyShop</h2>
+    <p>Resize the browser window to see the mobile and desktop views.</p>
+  </div>
+
+</body>
+</html>
