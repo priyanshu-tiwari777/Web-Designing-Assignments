@@ -1,0 +1,58 @@
+<html> 
+    <head>
+    <title>Course caricuiiam</title>
+    </head>
+    <body>
+    <h1 align="center">Course Curriculum
+    </h1>
+    <hr>
+    <h2>Introduction</h2>        
+    <p>Welcome to the <b>Course Curiculum</b>. This page demonstrates the use of <i>HTML formatting,</i> <u>lists</u> and special characters such as &,<,>,</p>        
+    <h2>Semster 1 subjects (Orderd List)</h2>        
+    <ol>            
+    <li>Mathmatics I</li>            
+    <li>Computer Fundamentals</li>            
+    <li>Programming in c</li>            
+    <li>Electronics</li>        
+    </ol> 
+    <h2>Programming Languagees(Unorderd List)</h2> 
+    <UL>    
+    <li>C</li>        
+    <LI>Java</LI>        
+    <li>python</li>        
+    <li>javasprint</li> 
+    </UL> 
+    <h2>Course Description(Description List)</h2> 
+    <dl>    
+    <dt>C Programming</dt>    
+    <dd>Learn basis of C programming including loops, array, and functions.</dd>   
+    <dt>Java</dt>    
+    <dd>Introduction to object-oriented programming concepts.</dd> 
+    </dl>
+    <h2>Course Modules (Nested list)</h2> 
+    <ol>    
+    <li> Module 1: Introduction to Programming</li> 
+    <ul type=circle>    
+    <li>Introdution</li>    
+    <li>History of computers</li> 
+    </ul>    
+    <li>Module2:Programming</li> 
+    <ul type=circle>    
+    <li>Variables&Data types</li>    
+    <li>Control Statements</li> 
+    </ul> 
+    <h2>Projects Works (Mixed Lists)</h2> 
+    <ul>   
+    <li>Web Development</li> 
+    <ol>     
+    <li>Html</li>    
+    <li>Css</li>
+    <li>Java script</li> 
+    </ol> 
+    <li>Database</li> 
+    <ol type=a> <li> My Sql</li> 
+    <li>moango Db</li> 
+    </ol> 
+    <hr> 
+    </body> 
+    </html>
